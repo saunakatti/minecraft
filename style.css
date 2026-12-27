@@ -122,6 +122,44 @@ a:hover {
 
 .content-box .text-content {
     max-width: 800px;
+    margin-bottom: 3em;
+}
+
+/* || Blog css */
+
+.blog-page {
+    display: flex;
+    flex-direction: row;
+}
+
+.blog {
+    width: 75%;
+}
+
+.blog-dir {
+    background-color: var(--color-brown2);
+    width: 25%;
+    margin: 1em;
+    height: fit-content;
+    padding: 1em;
+    margin-top: 1em;
+}
+
+.blog-dir h1 {
+    padding-bottom: 0.5em;
+}
+
+.blog-dir li, .blog-dir ul {
+    width: fit-content;
+    list-style: none;
+}
+
+.blog-heading {
+    background-color: var(--color-brown2);
+    margin-left: 1em;
+    margin-right: 1em;
+    padding: 1em;
+    margin-top: 1em;
 }
 
 @media(max-width: 1050px) {
@@ -148,5 +186,11 @@ a:hover {
     body {
         padding-top: 0;
     }
-
+    .blog-page {
+        flex-direction: column;
+    }
+    .blog-dir, .blog {
+        width: auto;
+    }
 }
+
